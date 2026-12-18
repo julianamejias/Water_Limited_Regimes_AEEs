@@ -1,0 +1,13 @@
+term,median,p25,p75,series
+"r (total AOD, SM)",-0.193,,,raw daily
+DUEXTTAU,-0.029,-0.08,0.019,raw daily
+BCEXTTAU,-0.017,-0.02,-0.015,raw daily
+OCEXTTAU,-0.125,-0.143,-0.098,raw daily
+SSEXTTAU,-0.008,-0.01,-0.005,raw daily
+SUEXTTAU,-0.013,-0.028,0.001,raw daily
+"r (total AOD, SM)",-0.022,,,deseasonalized
+DUEXTTAU,-0.013,-0.019,-0.01,deseasonalized
+BCEXTTAU,-0.008,-0.01,-0.007,deseasonalized
+OCEXTTAU,-0.047,-0.071,-0.033,deseasonalized
+SSEXTTAU,0.007,0.003,0.011,deseasonalized
+SUEXTTAU,0.048,0.028,0.069,deseasonalized
